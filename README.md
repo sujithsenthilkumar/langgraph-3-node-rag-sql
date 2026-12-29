@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 3-Node LangGraph: Router → RAG / SQL → Responder
 
 A small CPU-friendly teaching project using:
@@ -88,3 +89,7 @@ There are exactly three application nodes. RAG and SQL are branches inside the s
 - The SQL connection is opened read-only and query-only. This is a teaching safeguard, not a complete production security design.
 - The example expects the `employees` table and Chroma collection to have been initialized before starting `main.py`.
 - If you change the documents, rerun `python documents.py` after removing the old `chroma_db` directory if you want a clean rebuild.
+=======
+# langgraph-3-node-rag-sql
+A 3-Node RAG application built using LangGraph, LangChain, ChromaDB, and SQL. It combines document-based retrieval with database querying to answer user questions using relevant information from company policy documents and structured data.
+>>>>>>> ff3a6f014719d809648f74cd3334d8044a42fa44
