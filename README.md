@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # 3-Node LangGraph: Router → RAG / SQL → Responder
 
 A small CPU-friendly teaching project using:
